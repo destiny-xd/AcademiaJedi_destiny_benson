@@ -36,7 +36,11 @@ void testCalcularPerimetro() {
     assertEquals(esperado, c.calcularPerimetro(), 0.01);
 }
 
-
+    @Test
+void testMostrarRadio() {
+    Circulo c = new Circulo(4.0); 
+    assertEquals("4.0", c.mostrarRadio());
+}
 
 }
 
