@@ -29,7 +29,12 @@ void testCalcularArea() {
     assertEquals(esperado, c.calcularArea(), 0.0);
 }
 
-
+    @Test
+void testCalcularPerimetro() {
+    Circulo c = new Circulo(2.0);
+    double esperado = 2 * Math.PI * 2.0; 
+    assertEquals(esperado, c.calcularPerimetro(), 0.01);
+}
 
 
 
